@@ -1,0 +1,14 @@
+{
+  "name": "barac9492",
+  "description": "A Claude skill that audits and rewrites the positioning and pitch of vibecoded websites",
+  "owner": {
+    "name": "Ethan Cho"
+  },
+  "plugins": [
+    {
+      "name": "unslop-pitch",
+      "source": "./",
+      "description": "A positioning and pitch pass for vibecoded landing pages: 5-second clarity, wedge, proof, CTA, then a before/after rewrite applied in code"
+    }
+  ]
+}

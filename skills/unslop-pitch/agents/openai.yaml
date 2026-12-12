@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unslop Pitch"
+  short_description: "Sharpen the positioning, proof and CTA of a vibecoded site"
+  default_prompt: "Use $unslop-pitch on this landing page and show me the before/after rewrite first."
